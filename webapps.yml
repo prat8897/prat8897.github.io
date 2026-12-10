@@ -1,0 +1,30 @@
+- title: "Chimni"
+  description: "A 2D dataflow language where layout is grammar. Pipelines you read left to right, with an in-browser playground."
+  path: https://prat8897.github.io/chimni/
+- title: "DataScrub"
+  description: "Replaces names, emails, phone and ID numbers with placeholders in your browser before you paste text into AI, then restores them with a key. Nothing is uploaded."
+  path: https://getdatascrub.app/
+- title: "CubeWord"
+  description: "A new crossword wrapped around a 3D cube every day. Words run over edges and across faces."
+  path: https://prat8897.github.io/cubeword/
+- title: "Seer"
+  description: "A chess training app that shows why a move works: who attacks whom, which pieces cooperate, and what Stockfish expects next."
+  path: https://prat8897.github.io/Seer/
+- title: "Cue & Phrase"
+  description: "A browser DJ trainer with two decks, a mixer and a live beat grid. Six guided lessons, with MIDI controller support."
+  path: https://prat8897.github.io/DJOnline/
+- title: "TSP Visualiser"
+  description: "Watch a travelling salesman tour grow inward from the convex hull, one agreed move at a time. Place your own points and the tour re-solves."
+  path: https://prat8897.github.io/tsp-visualizer/
+- title: "The Operational Compass"
+  description: "A geometric framework connecting zero, complex numbers, e and tan(x) to derive arithmetic's operations and rederive calculus from rotation."
+  path: https://prat8897.github.io/CalculusAndE/
+- title: "Choose Your Own Adventure"
+  description: "An AI-driven choose-your-own-adventure story. You bring your own OpenAI API key."
+  path: https://prat8897.github.io/CreateYourOwnAdventureGame/
+- title: "How to center a div"
+  description: "A playground of CSS centering techniques: absolute, flexbox, grid, margin auto, table and transform."
+  path: https://prat8897.github.io/div-center/
+- title: "Book Writing App"
+  description: "A browser-based tool for drafting a book. Keeps your work in local storage and exports it as a .book.json file."
+  path: https://prat8897.github.io/book-writing-app/

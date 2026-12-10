@@ -12,5 +12,9 @@
       "/posts/wordle/wordle.html",
       "/posts/welcome/index.html"
     ]
+  },
+  {
+    "listing": "/webapps.html",
+    "items": []
   }
 ]

@@ -1,0 +1,14 @@
+---
+title: "Webapps"
+listing:
+  contents: webapps.yml
+  type: grid
+  grid-columns: 2
+  sort: false
+  sort-ui: false
+  filter-ui: false
+page-layout: full
+title-block-banner: true
+---
+
+Small apps and experiments I have built. They all run in your browser.

@@ -6,6 +6,8 @@ website:
   title: "Misfit Tidbits"
   navbar:
     right:
+      - href: webapps.qmd
+        text: Webapps
       - about.qmd
       - icon: github
         href: https://github.com/prat8897
@@ -13,6 +15,6 @@ format:
   html:
     theme: cosmo
     css: styles.css
-
-
-
+    include-after-body:
+      text: |
+        <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ae5257beb60644a09e1fe860c1ae1942"}'></script><!-- End Cloudflare Web Analytics -->
